@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/category: streaming-messaging
+  artifacthub.io/links: |
+    - name: Jitsi Meet
+      url: https://jitsi.org/jitsi-meet/
+    - name: Jitsi Meet Documentation
+      url: https://jitsi.github.io/handbook/docs/intro/
+    - name: Jitsi-Helm GitHub
+      url: https://github.com/jitsi-contrib/jitsi-helm
+apiVersion: v2
+appVersion: stable-11509-2
+description: Jitsi Meet packaged for Kubernetes
+home: https://github.com/jitsi-contrib/jitsi-helm
+icon: https://jitsi-contrib.github.io/jitsi-helm/jitsi-meet.png
+name: jitsi-meet
+sources:
+- - https://github.com/jitsi-contrib/jitsi-helm
+type: application
+version: 3.15.0
+
+...
+files:
+  jitsi-meet-3.15.0.tgz: sha256:2f216be9126181c23e8b5c2ae5f5f3d85e34903c2bbfad9ffae27f499e6a0e8c
+-----BEGIN PGP SIGNATURE-----
+
+wsFcBAEBCgAQBQJrEmyUCRCMkGqlTqyzCgAAQIMQADaldISV0XnPslkeYjCeujTG
+VUuUWMN57bUb/CTZaBRMBNXq4UzQZosnCm5QwWInNjhF0xyE44lafewUmv5WLV+T
+f0x5IpzThBqwNHFttUJriHHdTRjoaRz9xpHRmdeSPKmmzkVoHRsrb9057pzVs/Hy
+bpu9E9w/r0IRmFqyGy/ZrJ/K0ZS9mdJOzL1QL9f1smpQAnNNGF3scfjZFHuimxrs
+PbIvnERJbmm5IN5Vvx4HPWrIjdy4kUPfN8hDX9G7Ps1I7S9Jg2U02CiLDDExvJK6
+MJDrxbQxiPuSAiThoddZDn0q4YWtFvVNh9tqdCZI39j8xB2zuKGG+y6us3IJPH4y
+nGnxn3YHje5Yw+hKn577ZHreu4ubqrJKBPvCfFiff5iZc03iIDbVW3muI739tu3S
+kNuK92tx5fisM5BgRW1UwyNqBspEHdVg1ddDoRd33TDkINNxaZel7nwbxd5enqRD
+9BgRe+SiP+IqZvveil/NxIzZrIfK1vTkNe4aZGB55bMZrrSL23NgHuGm2HYq7AcA
+FC5+5bzHBmkDjnVoQBGKfhGb1jPThSOEYYfKUva/DJVOh4KG0gOcN7tArEdAIjE/
+OoYiNN6YCgJJ8QLXQrf8RJmVosFUAqX7AQgwhuek0rgQRtevEElq/4PW5zOVRYHr
+QPKUHzyUvZP+JDByVjhh
+=o45r
+-----END PGP SIGNATURE-----
