@@ -514,20 +514,6 @@ coturn:
     periodSeconds: 10
 
   initContainers:
-    busybox:
-      image: busybox:1.38.0
-      securityContext:
-        allowPrivilegeEscalation: false
-        capabilities:
-          drop:
-            - ALL
-        privileged: false
-        readOnlyRootFilesystem: true
-        runAsGroup: 1000
-        runAsNonRoot: true
-        runAsUser: 1000
-        seccompProfile:
-          type: RuntimeDefault
     acmeProxy:
       image: nginx:alpine
       securityContext:
@@ -1164,22 +1150,6 @@ jigasi:
           value: application/json
     periodSeconds: 10
 
-  initContainers:
-    busybox:
-      image: busybox:1.38.0
-      securityContext:
-        allowPrivilegeEscalation: false
-        capabilities:
-          drop:
-            - ALL
-        privileged: false
-        readOnlyRootFilesystem: true
-        runAsGroup: 1000
-        runAsNonRoot: true
-        runAsUser: 1000
-        seccompProfile:
-          type: RuntimeDefault
-
   affinity: {}
   annotations: {}
   automountServiceAccountToken: false
@@ -1401,22 +1371,6 @@ transcriber:
   whisper:
     customService: ""
     url: ""
-
-  initContainers:
-    busybox:
-      image: busybox:1.38.0
-      securityContext:
-        allowPrivilegeEscalation: false
-        capabilities:
-          drop:
-            - ALL
-        privileged: false
-        readOnlyRootFilesystem: true
-        runAsGroup: 1000
-        runAsNonRoot: true
-        runAsUser: 1000
-        seccompProfile:
-          type: RuntimeDefault
 
   affinity: {}
   annotations: {}

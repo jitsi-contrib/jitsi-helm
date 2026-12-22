@@ -135,12 +135,12 @@ spec:
               mountPath: /var/cache/nginx
         {{- end }}
         - name: init-coturn
-          image: "{{ .Values.coturn.initContainers.busybox.image }}"
-          imagePullPolicy: {{ pluck "pullPolicy" .Values.coturn.initContainers.busybox .Values.image | first }}
+          image: "{{ .Values.coturn.image.repository }}:{{ .Values.coturn.image.tag }}"
+          imagePullPolicy: {{ pluck "pullPolicy" .Values.coturn.image .Values.image | first }}
           resources:
             {{- toYaml .Values.coturn.resources | nindent 12 }}
           securityContext:
-            {{- toYaml .Values.coturn.initContainers.busybox.securityContext | nindent 12  }}
+            {{- toYaml .Values.coturn.securityContext | nindent 12 }}
           command:
             - sh
             - -c

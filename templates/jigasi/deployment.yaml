@@ -87,20 +87,20 @@ spec:
         {{- end }}
       initContainers:
         - name: wait-for-prosody
-          image: "{{ .Values.jigasi.initContainers.busybox.image }}"
-          imagePullPolicy: {{ pluck "pullPolicy" .Values.jigasi.initContainers.busybox .Values.image | first }}
+          image: "{{ .Values.jigasi.image.repository }}:{{ .Values.jigasi.image.tag | default .Chart.AppVersion }}"
+          imagePullPolicy: {{ pluck "pullPolicy" .Values.jigasi.image .Values.image | first }}
           resources:
             {{- toYaml .Values.jigasi.resources | nindent 12 }}
           securityContext:
-            {{- toYaml .Values.jigasi.initContainers.busybox.securityContext | nindent 12  }}
+            {{- toYaml .Values.jigasi.securityContext | nindent 12 }}
           command:
-            - sh
+            - bash
             - -c
             - |
-              echo "Waiting for Prosody on port 5280";
-              while ! nc -z -w 1 {{ include "jitsi-meet.xmpp.server" . }} 5280; do
-                sleep 1;
-              done;
+              echo "Waiting for Prosody on port 5280"
+              until timeout 1 bash -c "exec 3<>/dev/tcp/{{ include "jitsi-meet.xmpp.server" . }}/5280" 2>/dev/null; do
+                sleep 1
+              done
               echo ">> Prosody is available"
         {{- with .Values.jigasi.extraInitContainers }}
         {{- toYaml . | nindent 8 }}

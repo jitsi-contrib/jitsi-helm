@@ -8,11 +8,15 @@ metadata:
     helm.sh/hook: "test"
     helm.sh/hook-delete-policy: "hook-succeeded"
 spec:
+  {{- with .Values.imagePullSecrets }}
+  imagePullSecrets:
+    {{- toYaml . | nindent 4 }}
+  {{- end }}
   automountServiceAccountToken: false
   containers:
     - name: web-smoke-test
-      image: busybox:1.38.0
-      imagePullPolicy: IfNotPresent
+      image: "{{ .Values.web.image.repository }}:{{ .Values.web.image.tag | default .Chart.AppVersion }}"
+      imagePullPolicy: {{ pluck "pullPolicy" .Values.web.image .Values.image | first }}
       # "-O -" writes the response to stdout. Downloading to a file would fail
       # with the read-only root filesystem set below.
       command: ["wget"]
