@@ -12,6 +12,29 @@ entries:
           url: https://github.com/jitsi-contrib/jitsi-helm
     apiVersion: v2
     appVersion: stable-11653
+    created: "2026-12-22T16:29:13.467662013+03:00"
+    description: Jitsi Meet packaged for Kubernetes
+    digest: 63b3617b0e2208cc7fe9dd220945db5644be475b2861ccdba04424c65a15150c
+    home: https://github.com/jitsi-contrib/jitsi-helm
+    icon: https://jitsi-contrib.github.io/jitsi-helm/jitsi-meet.png
+    name: jitsi-meet
+    sources:
+    - https://github.com/jitsi-contrib/jitsi-helm
+    type: application
+    urls:
+    - https://jitsi-contrib.github.io/jitsi-helm/jitsi-meet-3.17.0.tgz
+    version: 3.17.0
+  - annotations:
+      artifacthub.io/category: streaming-messaging
+      artifacthub.io/links: |
+        - name: Jitsi Meet
+          url: https://jitsi.org/jitsi-meet/
+        - name: Jitsi Meet Documentation
+          url: https://jitsi.github.io/handbook/docs/intro/
+        - name: Jitsi-Helm GitHub
+          url: https://github.com/jitsi-contrib/jitsi-helm
+    apiVersion: v2
+    appVersion: stable-11653
     created: "2026-12-21T18:52:28.584896456+03:00"
     description: Jitsi Meet packaged for Kubernetes
     digest: 7227231dfe7174d1b726738da2ee973a45e079670ba8edd3fe49b879959d7178
@@ -1753,4 +1776,4 @@ entries:
     urls:
     - https://jitsi-contrib.github.io/jitsi-helm/jitsi-meet-0.1.2.tgz
     version: 0.1.2
-generated: "2026-12-21T18:52:28.406371735+03:00"
+generated: "2026-12-22T16:29:13.280776324+03:00"
